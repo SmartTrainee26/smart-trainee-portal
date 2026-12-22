@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة المتدرب الذكي</title>
+    <style>
+        body { 
+            font-family: Tahoma, sans-serif; 
+            background-color: #f0f4f8; 
+            margin: 0; 
+            padding: 20px; 
+            color: #333; 
+            font-size: 16px;
+        }
+        .container { 
+            max-width: 800px; 
+            margin: 0 auto; 
+            background: white; 
+            padding: 25px; 
+            border-radius: 16px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+        }
+        h1 { 
+            color: #007BFF; 
+            font-size: 28px; 
+            text-align: center; 
+            border-bottom: 3px solid #007BFF; 
+            padding-bottom: 12px; 
+            margin-top: 0; 
+        }
+        .card { 
+            background: #fdfdfd; 
+            padding: 20px; 
+            margin-bottom: 20px; 
+            border-radius: 10px; 
+            border: 1px solid #dcdcdc; 
+        }
+        .card h3 { 
+            margin-top: 0; 
+            color: #007BFF; 
+            font-size: 20px; 
+        }
+        label { 
+            display: block; 
+            margin-top: 12px; 
+            font-weight: bold; 
+            font-size: 16px; 
+            color: #333; 
+        }
+        input, select, button { 
+            width: 100%; 
+            padding: 14px; 
+            margin-top: 6px; 
+            border: 1px solid #ccc; 
+            border-radius: 8px; 
+            box-sizing: border-box; 
+            font-size: 16px; 
+        }
+        button { 
+            background-color: #007BFF; 
+            color: white; 
+            border: none; 
+            font-weight: bold; 
+            cursor: pointer; 
+            margin-top: 18px; 
+            font-size: 18px;
+        }
+        button:hover { 
+            background-color: #0056b3; 
+        }
+        .result { 
+            margin-top: 15px; 
+            padding: 12px; 
+            border-radius: 8px; 
+            font-weight: bold; 
+            text-align: center; 
+            font-size: 16px; 
+        }
+        .success { background-color: #d4edda; color: #155724; }
+        .error { background-color: #f8d7da; color: #721c24; }
+        .trainee-info { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 12px; 
+            font-size: 15px; 
+            background: #e8f4fd; 
+            padding: 15px; 
+            border-radius: 10px; 
+            margin-bottom: 15px; 
+            line-height: 1.8; 
+        }
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-top: 12px; 
+            font-size: 15px; 
+        }
+        th, td { 
+            border: 1px solid #dcdcdc; 
+            padding: 10px; 
+            text-align: center; 
+        }
+        th { 
+            background-color: #007BFF; 
+            color: white; 
+            font-size: 16px;
+        }
+        .badge-done { background: #d4edda; color: #155724; padding: 4px 8px; border-radius: 5px; font-weight: bold; }
+        .badge-remain { background: #fff3cd; color: #856404; padding: 4px 8px; border-radius: 5px; font-weight: bold; }
+        .alert-box { 
+            padding: 14px; 
+            border-radius: 8px; 
+            font-size: 15px; 
+            margin-bottom: 12px; 
+            line-height: 1.6; 
+        }
+        .alert-deprivation { background: #fff3cd; color: #856404; border-right: 6px solid #ffc107; }
+        .alert-assignment { background: #f8d7da; color: #721c24; border-right: 6px solid #dc3545; }
+        .alert-exam { background: #d4edda; color: #155724; border-right: 6px solid #28a745; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>💻 بوابة المتدرب الذكي</h1>
+    
+    <!-- بيانات المتدرب الشاملة -->
+    <div class="trainee-info">
+        <div><strong>الاسم:</strong> محمد القحطاني</div>
+        <div><strong>الرقم التدريبي:</strong> 442******</div>
+        <div><strong>التخصص:</strong> تقنية المعلومات</div>
+        <div><strong>الحالة الأكاديمية:</strong> منتظم</div>
+        <div><strong>الفصل التدريبي:</strong> 2026-2</div>
+        <div><strong>المرشد الأكاديمي:</strong> د. أحمد الغامدي</div>
+        <div><strong>المعدل التراكمي:</strong> 3.50</div>
+        <div><strong>المعدل الفصلي:</strong> 4.10</div>
+        <div><strong>الساعات المكتملة:</strong> 40 ساعة</div>
+        <div><strong>الساعات المتبقية:</strong> 9 ساعات</div>
+    </div>
+
+    <!-- لوحة التنبيهات والإشعارات المهمة -->
+    <div class="card">
+        <h3>🔔 التنبيهات والإشعارات الهامة</h3>
+        
+        <div class="alert-box alert-deprivation">
+            ⚠️ <strong>مؤشر الحرمان وغياب المواد:</strong> نسبة غيابك الحالية 0%. أنت في منطقة الأمان ولا توجد أي إنذارات حرمان مسجلة.
+        </div>
+
+        <div class="alert-box alert-assignment">
+            📚 <strong>الواجبات القادمة:</strong> مطلوب تسليم التقرير العملي لمقرر "أمن المعلومات المتقدم" قبل موعد أقصاه الخميس القادم.
+        </div>
+
+        <div class="alert-box alert-exam">
+            📝 <strong>الاختبارات القادمة:</strong> موعد الاختبار النصفي لمقرر "مشروع التخرج" يوم الأحد بعد القادم في تمام الساعة 08:00 صباحاً.
+        </div>
+    </div>
+
+    <!-- حاسبة المعدل -->
+    <div class="card">
+        <h3>📊 حاسبة المعدل التراكمي والفصلي</h3>
+        <label>الساعات المكتملة:</label>
+        <input type="number" id="completed" value="40">
+        
+        <label>الساعات المتبقية (الفصل الحالي):</label>
+        <input type="number" id="remaining" value="9">
+        
+        <label>المعدل التراكمي الحالي (من 5):</label>
+        <input type="number" step="0.01" id="currentGpa" value="3.50">
+        
+        <label>المعدل الفصلي المتوقع (من 5):</label>
+        <input type="number" step="0.01" id="semesterGpa" value="4.10">
+
+        <label>المعدل التراكمي المستهدف للتخرج:</label>
+        <input type="number" step="0.01" id="targetGpa" value="4.00">
+        
+        <button onclick="calculateGpa()">حساب التراكمي الجديد والمتطلب</button>
+        <div id="gpaResult" class="result" style="display: none;"></div>
+    </div>
+
+    <!-- جدول المقررات والحالة -->
+    <div class="card">
+        <h3>📚 الجدول الدراسي والحالة الأكاديمية</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>المقرر</th>
+                    <th>الساعات</th>
+                    <th>الحالة</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>مقدمة في تقنية المعلومات</td>
+                    <td>3</td>
+                    <td><span class="badge-done">مجتاز</span></td>
+                </tr>
+                <tr>
+                    <td>أساسيات البرمجة</td>
+                    <td>4</td>
+                    <td><span class="badge-done">مجتاز</span></td>
+                </tr>
+                <tr>
+                    <td>شبكات الحاسب (1)</td>
+                    <td>3</td>
+                    <td><span class="badge-done">مجتاز</span></td>
+                </tr>
+                <tr>
+                    <td>مشروع التخرج</td>
+                    <td>4</td>
+                    <td><span class="badge-remain">مسجل (الحالي)</span></td>
+                </tr>
+                <tr>
+                    <td>أمن المعلومات المتقدم</td>
+                    <td>5</td>
+                    <td><span class="badge-remain">مسجل (الحالي)</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- الخدمات السريعة -->
+    <div class="card">
+        <h3>⚡ الخدمات السريعة</h3>
+        <label>اختر الخدمة:</label>
+        <select id="quickService" onchange="runService()">
+            <option value="">-- اختر الخدمة المطلوبة --</option>
+            <option value="schedule">عرض الجدول الأسبوعي</option>
+            <option value="absence">الاستعلام عن الغياب والإنذارات</option>
+            <option value="excuse">تقديم عذر غياب / تأجيل</option>
+        </select>
+        <div id="serviceResult" class="result" style="display: none; background: #e8f4fd; color: #0c5460; text-align: right; padding: 12px;"></div>
+    </div>
+</div>
+
+<script>
+function calculateGpa() {
+    let completed = parseFloat(document.getElementById('completed').value);
+    let remaining = parseFloat(document.getElementById('remaining').value);
+    let current = parseFloat(document.getElementById('currentGpa').value);
+    let semGpa = parseFloat(document.getElementById('semesterGpa').value);
+    let target = parseFloat(document.getElementById('targetGpa').value);
+    
+    let totalHrs = completed + remaining;
+    let newCumulative = ((current * completed) + (semGpa * remaining)) / totalHrs;
+    
+    let requiredPoints = (target * totalHrs) - (current * completed);
+    let requiredGpa = requiredPoints / remaining;
+    
+    let resultDiv = document.getElementById('gpaResult');
+    resultDiv.style.display = 'block';
+    
+    let htmlMsg = `المعدل التراكمي المتوقع بعد الفصل: <strong>${newCumulative.toFixed(2)}</strong><br>`;
+    if (requiredGpa <= 5.0 && requiredGpa >= 0) {
+        htmlMsg += `للوصول لهدفك (${target})، تحتاج معدل فصلي بحد أدنى: <strong>${requiredGpa.toFixed(2)}</strong>`;
+        resultDiv.className = 'result success';
+    } else {
+        htmlMsg += `عذراً، المستهدف غير ممكن رياضياً مع رصيد الساعات الحالي.`;
+        resultDiv.className = 'result error';
+    }
+    resultDiv.innerHTML = htmlMsg;
+}
+
+function runService() {
+    let s = document.getElementById('quickService').value;
+    let res = document.getElementById('serviceResult');
+    if(!s) { res.style.display = 'none'; return; }
+    res.style.display = 'block';
+    
+    if(s === 'schedule') {
+        res.innerHTML = `📅 <strong>الجدول الأسبوعي:</strong><br>• الأحد: مشروع التخرج (08:00 ص - قاعة 204)<br>• الثلاثاء: أمن المعلومات (10:00 ص - معمل 3)`;
+    } else if(s === 'absence') {
+        res.innerHTML = `⚠️ <strong>حالة الغياب والحرمان:</strong><br>• نسبة الغياب الكلية: 0% (لا توجد أي إنذارات حرمان نشطة).`;
+    } else {
+        res.innerHTML = `📝 <strong>الخدمات الإلكترونية:</strong><br>• يمكنك تقديم الأعذار عبر بوابة الكلية الرسمية في قسم الخدمات الذاتية للمتدربين.`;
+    }
+}
+</script>
+
+</body>
+</html>
