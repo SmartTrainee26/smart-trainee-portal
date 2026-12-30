@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بوابة المتدرب الذكي</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f2;--card:#fff;--ink:#14302e;--soft:#587270;--main:#0b6e69;--line:#cfdedc;--gold:#c98a12}
+.dark{--bg:#0f1d1c;--card:#172b29;--ink:#e6f1ef;--soft:#9bb5b2;--main:#3fbdb4;--line:#2b4542;--gold:#e8b04a}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tajawal,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+header{background:var(--card);border-bottom:3px solid var(--main);padding:10px 14px;position:sticky;top:0}
+.top{display:flex;justify-content:space-between;align-items:center}
+nav{display:flex;gap:6px;overflow-x:auto;padding-top:8px}
+nav a{white-space:nowrap;padding:4px 12px;border:1px solid var(--line);border-radius:20px;color:var(--ink);text-decoration:none}
+nav a.on{background:var(--main);color:var(--bg)}
+main{max-width:760px;margin:auto;padding:14px}
+section{display:none}section.on{display:block}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px;overflow-x:auto}
+h1{font-size:1.5rem;margin:8px 0}h3{margin:0 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:12px}
+.grid .box{margin:0}.big{font-size:1.8rem;font-weight:800;color:var(--main)}
+table{width:100%;border-collapse:collapse}th,td{padding:8px;border-bottom:1px solid var(--line);text-align:right}
+input,select,textarea,button{font:inherit;width:100%;padding:9px;margin:4px 0 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button{background:var(--main);color:var(--bg);cursor:pointer}
+.top button{width:auto;margin:0;padding:4px 12px}
+progress{width:100%;height:16px;accent-color:var(--main)}
+.warn{border-right:5px solid var(--gold)}small{color:var(--soft)}
+.hero{background:linear-gradient(135deg,#0b6e69,#123f5c);color:#fff;border-radius:16px;padding:20px;margin-bottom:12px}
+.box{box-shadow:0 3px 10px #0001}.grid .box{border-top:4px solid var(--main);text-align:center}
+#login{position:fixed;inset:0;z-index:9;background:linear-gradient(135deg,#0b6e69,#123f5c);display:grid;place-items:center;padding:20px}
+#login[hidden]{display:none}#login .box{width:100%;max-width:340px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><b>بوابة المتدرب الذكي</b><button id="mode">ليلي / نهاري</button></div>
+<nav id="nav"></nav>
+</header>
+<main>
+
+<section id="home" data-t="الرئيسية">
+<div class="hero"><h1>أهلاً محمد 🎓</h1>مبروك إنهاء آخر اختبار، وبالتوفيق في النتائج</div>
+<div class="grid"><div class="box">المعدل التراكمي<div class="big">3.61</div></div><div class="box">المقررات<div class="big">6</div></div></div>
+</section>
+
+<section id="grad" data-t="تخرجي"><h1>رحلتي الدراسية</h1><div class="hero"><h1>🎓 محمد القحطاني</h1>دعم فني حاسب، الكلية التقنية</div><div class="box"><h3>محطات الرحلة</h3><p>✅ الفصل التدريبي الأول 1448</p><p>✅ آخر اختبار</p><p>⏳ إعلان النتائج</p></div></section>
+
+<section id="profile" data-t="ملفي">
+<h1>ملفي الشخصي</h1>
+<div class="box"><table>
+<tr><th>الاسم</th><td>محمد القحطاني</td></tr>
+<tr><th>الرقم التدريبي</th><td>442******</td></tr>
+<tr><th>التخصص</th><td>دعم فني حاسب</td></tr>
+<tr><th>الحالة</th><td>منتظم</td></tr>
+<tr><th>الفصل</th><td>الأول 1448</td></tr>
+<tr><th>المشرف</th><td>خالد الغريب</td></tr>
+</table></div>
+</section>
+
+<section id="courses" data-t="المقررات"><h1>المقررات</h1><input id="q" placeholder="ابحث عن مقرر"><div class="box"><table id="ct"><tr><th>المقرر</th><th>الحالة</th></tr><tr><td>مقدمة في أمن الشبكات</td><td>مسجل</td></tr><tr><td>مهارات الدعم الفني</td><td>مسجل</td></tr><tr><td>نظم التشغيل 2</td><td>مسجل</td></tr><tr><td>ورشة تأهيلية</td><td>مسجل</td></tr><tr><td>التأهيل للشهادات الاحترافية</td><td>مسجل</td></tr><tr><td>تجميع الحاسب وتشغيله</td><td>مسجل</td></tr></table></div></section>
+
+<section id="schedule" data-t="الجدول"><h1>الجدول الأسبوعي</h1><small>الفصل التدريبي الأول 1448، فرع شقراء</small><div class="box"><h3>الأحد</h3><table><tr><td><b>مهارات الدعم الفني</b><br><small>8:00 - 9:40 ص<br>قاعة 1310500005، فراس الخنيفر</small></td></tr><tr><td><b>نظم التشغيل 2</b><br><small>10:00 - 11:40 ص<br>قاعة 1310200003، جارالله المعزي</small></td></tr><tr><td><b>ورشة تأهيلية</b><br><small>12:30 - 3:50 م<br>قاعة 1310600005</small></td></tr></table></div><div class="box"><h3>الاثنين</h3><table><tr><td><b>نظم التشغيل 2</b><br><small>12:30 - 3:50 م<br>قاعة 1310200003، جارالله المعزي</small></td></tr></table></div><div class="box"><h3>الثلاثاء</h3><table><tr><td><b>التأهيل للشهادات الاحترافية</b><br><small>9:00 - 9:50 ص<br>قاعة 1310600001، متعب الوهيد</small></td></tr><tr><td><b>مقدمة في أمن الشبكات</b><br><small>10:00 - 11:40 ص<br>قاعة 1310600001، متعب الوهيد</small></td></tr><tr><td><b>تجميع الحاسب وتشغيله</b><br><small>12:30 - 3:50 م<br>قاعة 1310600002، فراس الخنيفر</small></td></tr></table></div><div class="box"><h3>الأربعاء</h3><table><tr><td><b>مقدمة في أمن الشبكات</b><br><small>10:00 - 11:40 ص<br>قاعة 1310600001، متعب الوهيد</small></td></tr><tr><td><b>تجميع الحاسب وتشغيله</b><br><small>12:30 - 1:20 م<br>قاعة 1310600001، فراس الخنيفر</small></td></tr><tr><td><b>مهارات الدعم الفني</b><br><small>2:20 - 4:00 م<br>قاعة 1310500005، فراس الخنيفر</small></td></tr></table></div></section>
+
+<section id="tasks" data-t="مهامي">
+<h1>مهامي</h1>
+<div class="box"><input id="task" placeholder="مهمة جديدة"><button id="add">أضف المهمة</button><div id="list"></div></div>
+</section>
+
+<section id="gpa" data-t="حاسبة المعدل">
+<h1>حاسبة المعدل (من 5)</h1>
+<div class="box">
+<label>ساعاتك المكتملة<input id="done" type="number" min="0"></label>
+<label>ساعات هذا الفصل<input id="hrs" type="number" min="1"></label>
+<label>المعدل الفصلي المتوقع<input id="term" type="number" min="0" max="5" step="0.01" value="4"></label>
+<label>المعدل التراكمي المستهدف<input id="goal" type="number" min="0" max="5" step="0.01" value="3.75"></label>
+<button id="calc">احسب المعدل</button><p id="res"></p></div>
+</section>
+
+<section id="requests" data-t="الطلبات">
+<h1>تقديم طلب</h1>
+<div class="box">
+<select id="type"><option>عذر غياب</option><option>تأجيل فصل</option><option>تعريف متدرب</option></select>
+<textarea id="why" rows="3" placeholder="اكتب السبب"></textarea>
+<button id="send">أرسل الطلب</button><p id="msg"></p></div>
+<div class="box"><h3>طلباتي</h3><div id="reqs"></div><small>عرض تجريبي: الطلبات تُحفظ في متصفحك فقط</small></div>
+</section>
+
+<section id="help" data-t="المساعدة">
+<h1>الأسئلة الشائعة</h1>
+<details class="box"><summary>كيف أقدم عذر غياب؟</summary>من صفحة الطلبات، اختر عذر غياب واكتب السبب.</details>
+<details class="box"><summary>كيف أحسب معدلي؟</summary>من صفحة حاسبة المعدل.</details>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const pages=[...document.querySelectorAll('section')];
+pages.forEach(s=>$('nav').insertAdjacentHTML('beforeend',`<a href="#${s.id}">${s.dataset.t}</a>`));
+function show(){
+  const id=pages.some(s=>'#'+s.id===location.hash)?location.hash.slice(1):'home';
+  pages.forEach(s=>s.classList.toggle('on',s.id===id));
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id));
+  scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+const load=k=>{try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return[]}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+$('mode').onclick=()=>document.body.classList.toggle('dark');
+$('q').oninput=e=>[...$('ct').rows].slice(1).forEach(r=>r.hidden=!r.textContent.includes(e.target.value.trim()));
+function list(key,box){
+  const items=load(key);$(box).textContent=items.length?'':'لا يوجد شيء حتى الآن';
+  items.forEach((t,i)=>{
+    const p=document.createElement('p'),b=document.createElement('button');
+    p.textContent=t;b.textContent='حذف';
+    b.onclick=()=>{items.splice(i,1);save(key,items);list(key,box)};
+    p.append(b);$(box).append(p);
+  });
+}
+const push=(k,v,box)=>{save(k,[...load(k),v]);list(k,box)};
+$('add').onclick=()=>{const v=$('task').value.trim();if(v){push('tasks',v,'list');$('task').value=''}};
+$('send').onclick=()=>{
+  const v=$('why').value.trim();
+  if(!v){$('msg').textContent='اكتب السبب أولاً';return}
+  push('reqs',$('type').value+': '+v,'reqs');$('why').value='';$('msg').textContent='تم إرسال الطلب';
+};
+$('calc').onclick=()=>{
+  const t=+$('term').value,g=+$('goal').value;
+  if([t,g].some(x=>x<0||x>5)){$('res').textContent='أدخل قيماً بين 0 و5';return}
+  const d=+$('done').value,h=+$('hrs').value;
+  if(d<0||h<=0||!$('done').value){$('res').textContent='اكتب ساعاتك المكتملة وساعات هذا الفصل';return}
+  const now=(3.61*d+t*h)/(d+h),need=(g*(d+h)-3.61*d)/h;
+  $('res').textContent='التراكمي الجديد: '+now.toFixed(2)+'. '+(need>5?'الهدف غير ممكن هذا الفصل.':'تحتاج معدلاً فصلياً '+Math.max(0,need).toFixed(2)+' لتحقق هدفك.');
+};
+list('tasks','list');list('reqs','reqs');
+</script>
+</body>
+</html>
